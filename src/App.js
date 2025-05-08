@@ -16,7 +16,6 @@ export default App;
 
 /* 
 
-TODO: fetch tasks from the API are reversed in the list :
 
 TODO: search tasks :
 
