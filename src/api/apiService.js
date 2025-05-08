@@ -1,8 +1,6 @@
 import axios from 'axios';
 
-
-// TODO: Replace it from the .env file
-const API_URL = 'http://localhost:4000'; // Replace with your API URL
+const API_URL = process.env.REACT_APP_API_URL;
 
 // Function to fetch tasks from the API
 export const fetchTasks = async () => {
@@ -44,7 +42,7 @@ export const deleteTask = async (taskId) => {
 // Function to update the completed status of a task
 export const updateTaskStatus = async (taskId, completed) => {
     try {
-        const response = await axios.patch(`${API_URL}/task/${taskId}`, {completed});
+        const response = await axios.patch(`${API_URL}/task/${taskId}`, { completed });
         console.log('Task status updated:', response.data); // Log the response
         return response.data.task; // Return the updated task object
     } catch (error) {
