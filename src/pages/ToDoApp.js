@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
-import ToDoHeader from '../components/ToDoHeader'; //  Path for ToDoHeader
-import ToDoInput from '../components/ToDoInput'; //  Path for ToDoInput
-import ToDoList from '../components/ToDoList'; //  Path for ToDoList
+import ToDoHeader from '../components/ToDoApp/ToDoHeader'; //  Path for ToDoHeader
+import ToDoInput from '../components/ToDoApp/ToDoInput'; //  Path for ToDoInput
+import ToDoList from '../components/ToDoApp/ToDoList'; //  Path for ToDoList
 import { fetchTasks, addTask as addTaskToAPI, deleteTask as deleteTaskFromAPI, updateTaskStatus } from '../api/apiService'; //  Path for API functions
 import styles from '../styles/ToDoAppStyle.module.css';
 

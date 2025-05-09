@@ -13,7 +13,7 @@ function SignUp() {
   return (
     <div className={styles.signup_page_container}>
       <div className={styles.signup_container}>
-        <h1 className={styles.signup_title}>Sign Up</h1>
+        <h1 className={styles.signup_title}>NOTED</h1>
         <form onSubmit={handleSubmit} className={styles.signup_form}>
           <input
             type="text"
@@ -36,7 +36,9 @@ function SignUp() {
             className={styles.signup_input}
             required
           />
+          <button type="submit" className={styles.signup_button}>Sign In</button>
           <button type="submit" className={styles.signup_button}>Sign Up</button>
+
         </form>
       </div>
     </div>

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import styles from '../styles/ToDoAppStyle.module.css'; // Import the CSS module
+import styles from '../../styles/ToDoAppStyle.module.css'; // Import the CSS module
 
 function ToDoInput({ addTask }) {
   const [text, setText] = useState('');

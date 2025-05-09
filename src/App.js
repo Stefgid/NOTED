@@ -21,6 +21,8 @@ export default App;
 
 /*
 
+TODO: Sort uncompleted tasks to the top
+
 TODO: Start the report 
 
 TODO: search tasks 
