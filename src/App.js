@@ -19,12 +19,9 @@ function App() {
 
 export default App;
 
-/* 
-
-TODO: Remove unecessary console logs 
+/*
 
 TODO: Start the report 
-
 
 TODO: search tasks 
 

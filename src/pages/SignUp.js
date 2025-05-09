@@ -1,4 +1,3 @@
-// filepath: c:\Users\stefa\Dev\React\todo\src\components\SignUp.js
 import { useNavigate } from 'react-router-dom'; // Import useNavigate
 import styles from '../styles/SignUpStyle.module.css'; // Import the CSS file
 
@@ -45,3 +44,10 @@ function SignUp() {
 }
 
 export default SignUp;
+
+
+
+
+// TODO: Put sign in button
+// TODO: Make a folder for sign/todo components and styles 
+// TODO: Break signup.js to components
