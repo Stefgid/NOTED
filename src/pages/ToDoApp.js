@@ -3,7 +3,7 @@ import ToDoHeader from '../components/ToDoHeader'; //  Path for ToDoHeader
 import ToDoInput from '../components/ToDoInput'; //  Path for ToDoInput
 import ToDoList from '../components/ToDoList'; //  Path for ToDoList
 import { fetchTasks, addTask as addTaskToAPI, deleteTask as deleteTaskFromAPI, updateTaskStatus } from '../api/apiService'; //  Path for API functions
-import '../styles/App.css'; //  Path for CSS
+import styles from '../styles/ToDoAppStyle.module.css';
 
 function ToDoApp() {
   const [tasks, setTasks] = useState([]);
@@ -93,7 +93,8 @@ function ToDoApp() {
   };
 
   return (
-    <div className="todo_app">
+    <div className={styles.todo_app}>
+      <h1 className={styles.todo_app__title}>Noted: Tasks</h1>
       <ToDoHeader />
       <ToDoInput addTask={addTask} />
       <ToDoList 
@@ -102,14 +103,13 @@ function ToDoApp() {
         deleteTask={deleteTask} 
       />
       <button 
-        id='functional_btn'
-        className="todo_app__clear-btn"
+        className={styles.todo_app__clear_btn} // Use styles object
         onClick={clearCompletedTasks}
       >
         Clear Completed
       </button>
       <button 
-        className="todo_app__export-btn"
+        className={styles.todo_app__export_btn} // Use styles object
         onClick={exportTasks}      
       >
         Export Tasks

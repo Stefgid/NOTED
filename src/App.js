@@ -1,26 +1,35 @@
 // App.jsx
-import './styles/App.css';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import styles from './styles/App.module.css'
 import ToDoApp from './pages/ToDoApp';
+import SignUp from './pages/SignUp';
 
 function App() {
   return (
-    <div className='app_body'>
-      <ToDoApp />
-    </div>
+    <Router>
+      <div className={styles.app_body}>
+        <Routes>
+          <Route path="/" element={<SignUp />} />
+          <Route path="/todo" element={<ToDoApp />} />
+        </Routes>
+      </div>
+    </Router>
   );
 }
 
 export default App;
 
-
-
 /* 
 
+TODO: Remove unecessary console logs 
 
-TODO: search tasks :
+TODO: Start the report 
 
-TODO: make folders :
 
-BUG: Does not work from other devices in the same netwrork :
+TODO: search tasks 
+
+TODO: make folders 
+
+BUG: Does not work from other devices in the same netwrork 
 !* *!
 */
