@@ -19,16 +19,9 @@ function App() {
 
 export default App;
 
-/*
 
-TODO: Sort uncompleted tasks to the top
-
-TODO: Start the report 
-
-TODO: search tasks 
-
-TODO: make folders 
-
-BUG: Does not work from other devices in the same netwrork 
-!* *!
-*/
+// FIXME: Keep the last tasks on top of the completed tasks
+// TODO: Start the report 
+// TODO: search tasks 
+// TODO: make folders 
+// BUG: Does not work from other devices in the same netwrork 

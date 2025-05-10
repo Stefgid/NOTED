@@ -92,13 +92,23 @@ function ToDoApp() {
     URL.revokeObjectURL(url);
   };
 
+  // Sort uncompleted tasks first
+  const sortedTasks = tasks.sort((a, b) => {
+    if (!a.completed && b.completed) return -1;
+    if (a.completed && !b.completed) return -1;
+    return 0;
+
+  }
+)
+
+
   return (
     <div className={styles.todo_app}>
       <h1 className={styles.todo_app__title}>Noted: Tasks</h1>
       <ToDoHeader />
       <ToDoInput addTask={addTask} />
       <ToDoList 
-        tasks={tasks} 
+        tasks={sortedTasks} 
         toggleTask={(id, completed) => toggleTask(id, completed)} 
         deleteTask={deleteTask} 
       />

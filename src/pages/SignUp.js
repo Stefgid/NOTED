@@ -50,6 +50,12 @@ export default SignUp;
 
 
 
-// TODO: Put sign in button
-// TODO: Make a folder for sign/todo components and styles 
 // TODO: Break signup.js to components
+// TODO: add forgot username/password
+
+
+
+
+/*
+    TODO:   - Start working on user authentication backend
+*/
