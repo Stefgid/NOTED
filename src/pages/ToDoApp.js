@@ -92,15 +92,16 @@ function ToDoApp() {
     URL.revokeObjectURL(url);
   };
 
-  // Sort uncompleted tasks first
+  // Sort tasks by completed status and then by date
+  // Uncompleted tasks first, then completed tasks sorted by date
   const sortedTasks = tasks.sort((a, b) => {
-    if (!a.completed && b.completed) return -1;
-    if (a.completed && !b.completed) return -1;
+    if (!a.completed && b.completed) return -1; // Uncompleted tasks first
+    if (a.completed && !b.completed) return 1;  // Completed tasks last
+    if (a.completed === b.completed) {
+      return new Date(a.createdAt) - new Date(b.createdAt); // Maintain original order by creation date
+    }
     return 0;
-
-  }
-)
-
+  });
 
   return (
     <div className={styles.todo_app}>

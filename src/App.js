@@ -20,7 +20,6 @@ function App() {
 export default App;
 
 
-// FIXME: Keep the last tasks on top of the completed tasks
 // TODO: Start the report 
 // TODO: search tasks 
 // TODO: make folders 

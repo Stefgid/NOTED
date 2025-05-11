@@ -51,7 +51,8 @@ export default SignUp;
 
 
 // TODO: Break signup.js to components
-// TODO: add forgot username/password
+// TODO: add forgot username/password buttons 
+
 
 
 
