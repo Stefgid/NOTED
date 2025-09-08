@@ -1,2 +1,2 @@
 # NOTED 
-A To-Do web app called NOTED. Using REACT  for the front-ent, EPXRESS.JS for the backend with a MONGODB database
+A To-Do web app called NOTED. Using REACT  for the front-ent,NODE.JS with the EPXRESS.JS framework for the backend and a MONGODB database
